@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ipca-setorial"
+version = "1.2.0"
+description = "Extração, validação e análise das séries dos grupos do IPCA (TCC I, PUC Goiás)"
+authors = [{ name = "Pedro Tomás" }]
+requires-python = ">=3.11"
+dependencies = ["numpy", "pandas", "scipy", "statsmodels", "matplotlib", "requests"]
+
+[project.scripts]
+ipca-setorial = "ipca_setorial.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

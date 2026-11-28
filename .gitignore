@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.coverage
+.pytest_cache/
+
+# Gerados pelo pacote ipca_setorial
+/dados/tratado/
+resultados/
+
+# Painel (os dados brutos em painel/dados/ são versionados: os testes os usam)
+painel/.streamlit/secrets.toml
+
+# Ambientes e credenciais locais
+.venv/
+venv/
+.env
