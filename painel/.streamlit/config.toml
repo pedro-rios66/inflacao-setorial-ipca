@@ -1,0 +1,23 @@
+# Tema claro e tema escuro do painel. Com os dois definidos, o visitante escolhe
+# em  menu ⋮ › Settings › Choose app theme  (Light, Dark ou o padrão do sistema).
+# Requer Streamlit 1.51 ou superior.
+
+[theme.light]
+base = "light"
+primaryColor = "#2a78d6"
+backgroundColor = "#fcfcfb"
+secondaryBackgroundColor = "#f2f1ee"
+textColor = "#0b0b0b"
+
+[theme.dark]
+base = "dark"
+primaryColor = "#5b9cf0"
+backgroundColor = "#121418"
+secondaryBackgroundColor = "#1c1f25"
+textColor = "#ebe9e4"
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false
