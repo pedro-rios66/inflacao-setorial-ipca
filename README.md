@@ -104,6 +104,6 @@ instituições.
 
 ## Como citar
 
-RIOS, P. T. **ipca_setorial**: extração, validação e análise das séries dos
+RIOS, P. T. C. **ipca_setorial**: extração, validação e análise das séries dos
 grupos do IPCA. Versão 1.2.0. [S. l.], 2026. Disponível em:
 <https://github.com/pedro-rios66/inflacao-setorial-ipca>.
